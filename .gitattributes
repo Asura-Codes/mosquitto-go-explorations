@@ -1,0 +1,2 @@
+# Shell code runs inside Linux containers and must keep LF line endings on Windows.
+* text=auto eol=lf
