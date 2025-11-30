@@ -1,0 +1,49 @@
+services:
+  haproxy:
+    image: haproxy:3.2.9
+    container_name: haproxy-lb
+    ports:
+      - "1883:1883"
+      - "8404:8404"
+    volumes:
+      - ./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    depends_on:
+      mosquitto1:
+        condition: service_healthy
+      mosquitto2:
+        condition: service_healthy
+      mosquitto3:
+        condition: service_healthy
+
+  mosquitto1:
+    image: eclipse-mosquitto:2.0.22
+    container_name: mosquitto1
+    healthcheck:
+      test: ["CMD", "mosquitto_sub", "-t", "$$SYS/broker/version", "-C", "1", "-W", "2"]
+      interval: 1s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
+
+  mosquitto2:
+    image: eclipse-mosquitto:2.0.22
+    container_name: mosquitto2
+    healthcheck:
+      test: ["CMD", "mosquitto_sub", "-t", "$$SYS/broker/version", "-C", "1", "-W", "2"]
+      interval: 1s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
+
+  mosquitto3:
+    image: eclipse-mosquitto:2.0.22
+    container_name: mosquitto3
+    healthcheck:
+      test: ["CMD", "mosquitto_sub", "-t", "$$SYS/broker/version", "-C", "1", "-W", "2"]
+      interval: 1s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
