@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Lab 01: Run", "detail": "Start a broker", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab1"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 02: Run", "detail": "Publish and subscribe", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab2"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 03: Run", "detail": "Quality of service and retained messages", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab3"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 04: Run", "detail": "Messages for an offline subscriber", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab4"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 05: Run", "detail": "Last will and request-reply", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab5"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 06: Run", "detail": "Users and access rights", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab6"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 07: Run", "detail": "MQTT 5: shared subscriptions and properties", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab7"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 08: Run", "detail": "Broker statistics", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab8"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 09: Run", "detail": "Connect two brokers with a bridge", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab9"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 10: Run", "detail": "Keep state in retained messages", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab10"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 11: Run", "detail": "MQTT in the browser", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab11"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 12: Run", "detail": "Collect data from two sites", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab12"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 13: Run", "detail": "Encryption with mutual TLS", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab13"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 14: Run", "detail": "High availability with three independent brokers", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab14"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 15: Run", "detail": "Load balancing and its limit", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab15"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 16: Run", "detail": "Copy messages between brokers", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab16"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 17: Run", "detail": "Manage users at runtime", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab17"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}},
+    {"label": "Lab 18: Run", "detail": "Ask an external service for access", "type": "shell", "command": "pwsh -NoProfile -File run.ps1", "options": {"cwd": "${workspaceFolder}/lab18"}, "problemMatcher": [], "presentation": {"panel": "shared", "clear": true}}
+  ]
+}
